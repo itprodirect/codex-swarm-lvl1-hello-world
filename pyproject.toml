@@ -1,0 +1,12 @@
+[project]
+name = "swarm-hello"
+version = "0.1.0"
+description = "Hello-world repo for practicing Codex multi-agent swarms"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+swarm-hello = "swarm_hello.cli:main"
